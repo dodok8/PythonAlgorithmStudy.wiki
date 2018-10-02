@@ -1,1 +1,1 @@
-dodok8@gmail.com
+내용에 대한 문의나 잘못된 내용이 있으면 dodok8@gmail.com으로 알려주세요.
